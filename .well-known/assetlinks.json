@@ -1,0 +1,32 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.deibideu46.voyage",
+      "sha256_cert_fingerprints": [
+        "82:C9:F3:AC:2D:4D:AF:6C:E7:CD:21:5B:B1:1F:0D:55:AF:30:8C:31:71:AE:2A:C7:59:B9:96:A3:AF:70:AB:62"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.deibideu46.samgukgi",
+      "sha256_cert_fingerprints": [
+        "93:E8:C4:04:E6:66:A9:92:30:F5:24:CB:72:6E:A3:40:82:29:ED:74:17:7B:55:F3:59:8F:04:66:16:E1:C4:78"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.deibideu46.twa",
+      "sha256_cert_fingerprints": [
+        "B1:97:94:AC:35:87:E8:A1:EA:6B:C9:6D:BE:E9:8E:E0:A3:B5:BF:F4:B2:C4:51:E1:3A:DB:F1:D9:15:6C:12:4A"
+      ]
+    }
+  }
+]
