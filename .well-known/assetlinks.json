@@ -1,6 +1,8 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.deibideu46.voyage",
@@ -10,7 +12,9 @@
     }
   },
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.deibideu46.samgukgi",
@@ -20,12 +24,26 @@
     }
   },
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.deibideu46.twa",
       "sha256_cert_fingerprints": [
         "B1:97:94:AC:35:87:E8:A1:EA:6B:C9:6D:BE:E9:8E:E0:A3:B5:BF:F4:B2:C4:51:E1:3A:DB:F1:D9:15:6C:12:4A"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.deibideu46.yeonggeol",
+      "sha256_cert_fingerprints": [
+        "FC:4D:7D:BB:3A:EE:13:70:95:CE:5C:7B:87:72:7F:65:F0:65:63:30:B9:08:6E:17:5E:B4:B1:AB:B6:2A:71:1E"
       ]
     }
   }
