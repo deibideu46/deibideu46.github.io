@@ -32,6 +32,12 @@
   .desc { margin-top: 3px; font-size: 13px; color: #9db3c4; }
   footer { font-size: 12px; color: #6e8698; text-align: center; }
   footer a { color: #8fb0c7; }
+  /* 6개 카드가 844·720 높이 화면에서도 스크롤 없이 한눈에 들어오도록 짧은 화면만 여백을 압축 */
+  @media (max-height: 900px) {
+    body { padding: 16px 18px; gap: 14px; }
+    main { gap: 10px; }
+    a.card { padding: 11px 16px; }
+  }
 </style>
 </head>
 <body>
