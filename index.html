@@ -34,9 +34,14 @@
   footer a { color: #8fb0c7; }
   /* 6개 카드가 844·720 높이 화면에서도 스크롤 없이 한눈에 들어오도록 짧은 화면만 여백을 압축 */
   @media (max-height: 900px) {
-    body { padding: 16px 18px; gap: 14px; }
-    main { gap: 10px; }
-    a.card { padding: 11px 16px; }
+    body { padding: 12px 18px; gap: 10px; }
+    header h1 { font-size: clamp(24px, 5vw, 32px); margin-bottom: 4px; }
+    header p { font-size: 13.5px; }
+    main { gap: 8px; }
+    a.card { padding: 9px 14px; gap: 13px; }
+    a.card img { width: 48px; height: 48px; border-radius: 12px; }
+    .name { font-size: 18px; }
+    .desc { font-size: 12.5px; }
   }
 </style>
 </head>
@@ -88,7 +93,13 @@
       <div class="desc">동적 시세·자동 무역 호송대·항구 사업장·총독 승급 — 40개 항구를 누비는 무역 항해</div>
     </div>
   </a>
-<a class="card" href="https://deibideu46.github.io/dongbang-sangdan-side-playtest/side-improved.html"><div><div class="name">동방상단<span class="beta">시험판</span></div><div class="desc">마을 이동·교역·용병·전투를 체험하는 경영 RPG</div></div></a></main>
+  <a class="card" href="https://deibideu46.github.io/dongbang-sangdan-side-playtest/">
+    <img src="/thumbs/dongbang-sangdan.png" alt="" loading="lazy">
+    <div>
+      <div class="name">동방상단<span class="beta">신작</span></div>
+      <div class="desc">조선·일본·중국 17거점 바닷길 무역과 보스 — 도시별 시세·실시간 전략 전투·용병 육성</div>
+    </div>
+  </a></main>
 <footer>
   Android 앱(APK) 다운로드: <a href="/gababo-samgukji/gababo-samgukji-v2-14.apk">가바보삼국지</a> · <a href="/gababo-samgukji/samgukgi/gababo-samgukgi-v4-3.apk">가바보삼국기</a> · <a href="/gababo-samgukji/voyage/gababo-voyage.apk">가바보대항해</a> · <a href="/gababo-samgukji/yeonggeol/gababo-yeonggeol.apk">가바보영걸삼국</a>
 </footer>
